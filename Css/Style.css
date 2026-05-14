@@ -1,0 +1,118 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+
+body {
+    background-color: #1E1E1E;
+    color: white;
+}
+
+.container{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr); 
+    gap: 50px;
+    margin: 25px;
+}
+
+.item{
+    width: 100%;
+    background-color: #3B2C68; 
+    border-radius: 15px;
+    padding: 15px; 
+}
+
+img{
+    width: 100%;
+    transition: 0.3s;
+    border-radius: 10px; 
+}
+
+img:hover{
+    transform: scale(1.05); 
+}
+
+h1{
+    border-left: 12px solid #FACC15;
+    padding-left: 20px;
+    margin-left: 20px; 
+}
+
+
+h1, h2, .menulogo{ 
+    font-family: "Nunito Sans", sans-serif;
+    font-weight: 400;
+}
+
+p{
+    font-family: "Nunito Sans", sans-serif;
+    font-weight: 400;
+    margin-bottom: 15px; 
+}
+
+h2:hover{
+    color: #FACC15; 
+    cursor: pointer;  
+}
+
+
+.barra-navegacion{
+    background-color: #111111;
+    color: white;
+    text-align: center; 
+    padding: 20px;
+    margin-bottom: 20px;
+    position: sticky;
+    top: 0;
+}
+
+li{
+    display: inline;
+    padding-left: 20px;
+}
+
+li:hover{
+    background-color: #3B2C68; 
+    cursor: pointer;
+    padding: 10px;  
+    border-radius: 5px;
+}
+
+a{
+    text-decoration: none;
+    color: white;
+}   
+
+
+.btn-game {
+    background-color: #FACC15;
+    color: black;
+    padding: 10px 20px;
+    border-radius: 5px;
+    font-weight: bold;
+    display: inline-block;
+}
+
+.btn-game:hover {
+    background-color: white; 
+}
+
+
+.articulo-detalle {
+    width: 80%; 
+    margin: 40px auto; 
+    background-color: #3B2C68; 
+    padding: 30px;
+    border-radius: 15px;
+}
+
+
+footer{
+    background-color: #111111; 
+    color: white;
+    font-size: 20px; 
+    text-align: center;
+    padding: 20px;
+    margin-top: 50px;
+}
